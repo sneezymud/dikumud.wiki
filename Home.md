@@ -4,10 +4,10 @@ DikuMUD is preserved specifically here because it is the parent of [SillyMUD](/s
 
 What I have done here is checked in the first release, then wiped the source and checked the second release in on top of it. This way you can easily view the changes made between releases.
 
-These two checkins represent the best copies I could find on the Net.
+These two checkins represent the best copies I could find on the Net:
 
-* gamma commit: ef234818cf8b4313c4454b4c423c4866b41878970
-* alfa commit: f3a5f410c2b7fe5b10f94a6ecb83d61580f610bf
+* [gamma commit](ef234818cf8b4313c4454b4c423c4866b41878970)
+* [alfa commit](f3a5f410c2b7fe5b10f94a6ecb83d61580f610bf)
 
 # DikuMUD "diku-linux.tar.gz" gamma release
 
