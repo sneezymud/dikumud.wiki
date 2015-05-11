@@ -1,20 +1,18 @@
-DikuMUD is an all-original opensource MUD that is the direct ancestor of many MUDs living and extinct. It started in 1990 and made only two official releases, both in 1991. For more information consult
-[Wikipedia](https://en.wikipedia.org/wiki/DikuMUD). DikuMUD is publicly available under the 
+DikuMUD is from-scratch opensource MUD that is the original ancestor of many MUDs living and extinct. The project started in 1990 and made only two official releases in 1991. DikuMUD is opensource software available under the [DikuMUD License](/sneezymud/dikumud/blob/master/doc/license.doc), which among other things forbids making a profit using DikuMUD. It also forbids "publishing" DikuMUD without contacting the authors first, a restriction I utterly failed to comply with. For more information consult [Wikipedia](https://en.wikipedia.org/wiki/DikuMUD).
 
-DikuMUD is preserved here because [SillyMUD](/sneezymud/sillymud) is based on its first release, and [SneezyMUD](/sneezymud/sneezymud) in turn was forked from SillyMUD. Of course, there are MANY more than just these two ancestors in DikuMUD's family tree.
+DikuMUD is preserved specifically here because it is the parent of [SillyMUD](/sneezymud/sillymud) (based on its first release), which in turn gave birth to [SneezyMUD](/sneezymud/sneezymud). Of course, there are MANY more than just these two descendants in DikuMUD's family tree.
 
-These two checkins represent the best copies the committer could find of the two DikuMUD releases, codenames gamma and alfa.
+What I have done here is checked in the first release, then wiped the source and checked the second release in on top of it. This way you can easily view the changes made between releases.
 
-* gamma checkin: ef234818cf8b4313c4454b4c423c4866b41878970
-* alfa checkin: 
+These two checkins represent the best copies I could find on the Net.
+
+* gamma commit: ef234818cf8b4313c4454b4c423c4866b41878970
+* alfa commit: f3a5f410c2b7fe5b10f94a6ecb83d61580f610bf
 
 # DikuMUD "diku-linux.tar.gz" gamma release
 
+This is the first release, from March 1991. It's actually a Linux port that was done in November 1992, and is the only copy of gamma I could find on the net. It contained some pointless exe flags that I cleaned up, probably from the original release. All other copies of gamma I could find that do not have the above filename are in fact the same archive only dirtier - run once in 1994 and re-archived, including a fresh playerfile and boot log. It appears the port involved mainly socket-related changes. You can see some of those changes being reverted in the diff between alfa
 
-This is the first release, from March 1991, as found on various MUD source archive with that filename. It actually contains a Linux port done in November 1992, and is the only copy of gamma I could find on the net. What changes they made to the C files it is hard to say. Pretty much everything in /lib and /doc has updated timestamps. Hopefully the changes were shallow.
+# DikuMUD alfa release
 
-Any copy of gamma I could find that did NOT have the above filename, was
-in fact the Linux port, only a copy that had been run once in 1994 (and
-we can see what names they picked in the playerfile)
-
-The first release. The gamma archive found is actually that of a Linux port made in November 1991. Most of the file timestamps are from April 1991, but several C files and pretty much all of doc and lib have November timestamps. The [README.linux]
+There is only one copy of alfa available on the net, period. It appears to be pristine, except that the file timestamps are all from November 1991, and alfa was released in July. I don't consider it likely that changes were made to this copy after release, but you can never tell.
