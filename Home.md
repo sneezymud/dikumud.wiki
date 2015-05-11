@@ -6,8 +6,8 @@ What I have done here is checked in the first release, then wiped the source and
 
 These two checkins represent the best copies I could find on the Net:
 
-* [gamma commit](ef234818cf8b4313c4454b4c423c4866b41878970)
-* [alfa commit](f3a5f410c2b7fe5b10f94a6ecb83d61580f610bf)
+* [gamma commit](/sneezymud/dikumud/commit/ef234818cf8b4313c4454b4c423c4866b41878970)
+* [alfa commit](/sneezymud/dikumud/commit/f3a5f410c2b7fe5b10f94a6ecb83d61580f610bf)
 
 # DikuMUD "diku-linux.tar.gz" gamma release
 
